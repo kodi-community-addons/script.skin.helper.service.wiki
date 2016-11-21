@@ -22,3 +22,24 @@ A few informative Window Properties providing media totals and skin information.
 |SkinHelper.TotalMoviesInSets | total number of Movies belonging to moviesets |
 |SkinHelper.ContentHeader | Shows the real amount of items (excluding any all* entries and the content type, for example: "23 albums"|
 
+________
+
+
+#### Widget reload properties
+If you need to refresh a widget automatically after the library is changed or after playback stop you can append these to the widget path.
+
+For example:
+
+```
+plugin://myvideoplugin/episodes/?latest&amp;reload=$INFO[widgetreload-episodes)]
+```
+
+| property 			| description |
+|:-----------------------------	| :----------- |
+|widgetreload | will change if any video content is added/changed in the library or after playback stop of any video content (in- or outside of library |
+|widgetreload-episodes | will change if episodes content is added/changed in the library or after playback stop of episodes content (in- or outside of library |
+|widgetreload-movies | will change if movies content is added/changed in the library or after playback stop of movies content (in- or outside of library |
+|widgetreload-tvshows | will change if tvshows content is added/changed in the library |
+|widgetreload-music | will change if any music content is added/changed in the library or after playback stop of music (in- or outside of library |
+|widgetreload2 | will change every 10 minutes (e.g. for pvr widgets or favourites |
+
