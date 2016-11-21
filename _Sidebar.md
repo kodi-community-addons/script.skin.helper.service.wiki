@@ -1,9 +1,9 @@
 ### [Settings](Settings)
 
 ### Window Properties
-#### * [General properties](General-window-properties)
+#### [General properties](General-window-properties)
 
-#### * [Listitem Properties](Listitem-Properties---Common)
+#### [Listitem Properties](Listitem-Properties---Common)
 * [Common properties](Listitem-Properties---Common)
 * [Video files](ListItem-Properties---Video-files)
 * [All video items](Listitem-Properties---All-video-items)
