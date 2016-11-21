@@ -2,7 +2,8 @@
 Provides animated artwork (cached locally)
 For more info, see: http://forum.kodi.tv/showthread.php?tid=215727
 
-Only available when enabled as skin setting -->** Skin.SetBool(SkinHelper.EnableAnimatedPosters)**
+Only available when enabled as skin setting:
+** Skin.SetBool(SkinHelper.EnableAnimatedPosters)**
 
 | property 			| description |
 |:-----------------------------	| :----------- |
