@@ -22,3 +22,4 @@ _________________
 _________________
 ### Script features
 #### [Tools](Tools)
+#### [Skin Settings](Skin-Settings)
