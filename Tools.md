@@ -265,4 +265,23 @@ Offcourse make sure to remove any other references which replaces the window...
 The duration parameter is optional, this will set the amount of seconds that an image will be shown as splash, defaults to 5 seconds if ommitted.
 Music and video files always default to play to the end before closing the splash screen.
 
+________________________________________________________________________________________________________
+
+
+#### Get clean filename
+```
+RunScript(script.skin.helper.service,action=getfilename,output=RealFileName)
+```
+Some addons (like Emby for example) have a meaningless long plugin path as filename but that path contains the actual filename somewhere in the path. In for example DialogVideoInfo you want to display the file's path but you want to show the actual filename and not that long plugin:// path
+
+If you call this method in the onload of your dialog, the filename will be extracted (if possible) and stored into a window property of your choice.
+
+
+Parameters:
+* output: the name of the Window (Home) Property to store the outcome
+
+NOTE:
+If you want to retrieve the actual filename for the currently playing item, use action getplayerfilename
+________________________________________________________________________________________________________
+
 
