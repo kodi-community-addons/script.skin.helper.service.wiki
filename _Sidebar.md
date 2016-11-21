@@ -4,6 +4,7 @@
 * [All video items](Listitem-Properties---All-video-items)
 * [Movie sets](Listitem-Properties---Movie-sets)
 * [Music](Listitem-Properties---Music-items)
+* [PVR](Listitem-Properties---PVR)
 * [Artwork](Listitem-Properties---Artwork)
 * [Extrafanart](ListItem-Properties---Extrafanart)
 * [Studio Logos](Listitem-Properties---Studio-logos)
