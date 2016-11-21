@@ -16,9 +16,9 @@
 #### [Use properties for widgets](Widget-Properties)
 
 #### [Use properties for player](Player-Properties)
-
+_________________
 ### Settings
 #### [Settings](Settings)
-
+_________________
 ### Script features
 #### [Tools](Tools)
