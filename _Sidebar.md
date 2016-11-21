@@ -1,4 +1,5 @@
 ### [Listitem Properties](Listitem-Window-Properties)
 * [Common properties](Listitem-Window-Properties)
 * [Video files](ListItem-Properties---Video-files)
+* [All video items](Listitem-Properties---All-video-items)
 * [Extrafanart](Extrafanart)
