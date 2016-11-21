@@ -7,4 +7,5 @@
 * [PVR](Listitem-Properties---PVR)
 * [Artwork](Listitem-Properties---Artwork)
 * [Extrafanart](ListItem-Properties---Extrafanart)
+* [Animated Art](Listitem-Properties---Animated-Art)
 * [Studio Logos](Listitem-Properties---Studio-logos)
