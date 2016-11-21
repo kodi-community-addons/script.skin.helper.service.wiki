@@ -2,7 +2,9 @@
 This little workaround let's you add an alphabet strip in your media view to quickly jump to a certain sort letter in the list.
 All you have to do is include a panel inside your media view with the following path:
 
+```
 plugin://script.skin.helper.service/?action=alphabet&amp;reload=$INFO[Container.NumItems]
+```
 
 This will present you an alphabet listing. If you click a letter, the listing will jump to ther chosen letter.
 
