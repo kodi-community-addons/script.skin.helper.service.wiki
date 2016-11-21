@@ -27,3 +27,4 @@ _________________
 * [Tools](Tools)
 * [Skin Settings](Skin-Settings)
 * [Resource addons tools](Tools-for-resource-addons)
+* [(forced) Views]((forced)-Views)
