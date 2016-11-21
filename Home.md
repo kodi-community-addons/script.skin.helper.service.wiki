@@ -1,5 +1,7 @@
-This wiki will get you get started using Skinhelper in your skin.
+This wiki will get you get started using Skin Helper Service in your skin.
+
 At the right you will notice a navigation pane linking to all subjects of the wiki.
+
 
 **The script provides the following functionality:**
 
