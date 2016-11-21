@@ -1,3 +1,5 @@
+### [Settings](Settings)
+
 ### [Listitem Properties](Listitem-Properties---Common)
 * [Common properties](Listitem-Properties---Common)
 * [Video files](ListItem-Properties---Video-files)
