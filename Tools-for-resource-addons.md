@@ -1,6 +1,6 @@
 The script comes with a few helper methods that makes working with Kodi Image Resource Addons a bit easier.
 
-
+_____________
 #### Select Image
 ```
 RunScript(script.skin.helper.service,action=selectimage,skinstring=defaultbackground,resourceaddon=resource.images.skinbackgrounds        
