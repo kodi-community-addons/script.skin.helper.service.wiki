@@ -30,3 +30,4 @@ _________________
 * [(forced) Views]((forced)-Views)
 * [Cast Details](Cast-details)
 * [Alphabet Jump](Alphabet-Jump)
+* [Helpers for skinshortcuts](Helpers-for-skinshortcuts)
