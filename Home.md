@@ -20,7 +20,7 @@ I try to implement each feature of the script in my own Titan skin. Just browse 
 
 ____________________
 
-Also check out these other complementary Skin Helper addons:
+**Also check out these other complementary Skin Helper addons:**
 
 * [Skin Helper Widgets](https://github.com/marcelveldt/script.skin.helper.widgets) - providing widgets for all kinds of media types
 
