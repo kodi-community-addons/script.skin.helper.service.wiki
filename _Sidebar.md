@@ -2,4 +2,5 @@
 * [Common properties](Listitem-Properties---Common)
 * [Video files](ListItem-Properties---Video-files)
 * [All video items](Listitem-Properties---All-video-items)
+* [Artwork](Listitem-Properties---Artwork)
 * [Extrafanart](Extrafanart)
