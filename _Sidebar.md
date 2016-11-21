@@ -15,3 +15,4 @@
 * [Animated Art](Listitem-Properties---Animated-Art)
 * [Studio Logos](Listitem-Properties---Studio-logos)
 
+#### [Use properties for widgets](Widget-Properties)
