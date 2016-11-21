@@ -130,3 +130,140 @@ Make sure that you use a multiimage control in DialogBusy.xml. Example code:
 </control>
 ```
 
+_______________________________________________________________________________________________________
+
+#### Toggle Kodi setting
+Can be used to set/unset a specific Kodi system setting (boolean).
+
+```
+RunScript(script.skin.helper.service,action=togglekodisetting,setting=[NAME OF THE SETTING IN GUISETTINGS]             
+```
+You must supply the name of the setting as can be found in guisettings.xml or the Json API
+
+#####Example: Toggle the RSS feed
+```
+<!--toggle rss feed-->
+<control type="radiobutton" id="123456">
+    <label>Show RSS Feed</label>
+    <onclick>XBMC.RunScript(script.skin.helper.service,action=togglekodisetting,setting=lookandfeel.enablerssfeeds)</onclick>
+    <selected>system.getbool(lookandfeel.enablerssfeeds)</selected>
+</control>
+```
+
+________________________________________________________________________________________________________
+
+#### Set Kodi setting
+Can be used to set a specific Kodi system setting (boolean/string/int).
+
+```
+RunScript(script.skin.helper.service,action=setkodisetting,setting=[NAME OF THE SETTING IN GUISETTINGS],value=[VALUE FOR THE SETTING]             
+```
+You must supply the name of the setting as can be found in guisettings.xml or the Json API and the value.
+
+Example: Set the skin's sound addon
+```
+XBMC.RunScript(script.skin.helper.service,action=togglekodisetting,setting=lookandfeel.soundskin,value=resource.uisounds.titan.modern)
+```
+
+________________________________________________________________________________________________________
+
+#### Save skin image
+The Kodi builtin Skin.SetImage( only links to a image on a external location, good enough for most situations.
+If skin settings are transfered this is a bit inconvenient as the image is lost.
+The method in this script will save the image that the user selects to the skin's folder in addon_data, that way the image is preserved.
+Also when a skin backup is made by using this script's backup feature, the image will also be copied.
+
+```
+RunScript(script.skin.helper.service,action=saveskinimage,skinstring=[THE SKIN STRING TO SET],multi=[OPTIONAL: true/false],header=[OPTIONAL: header for select window]             
+```
+You must supply the name of the skin string that must be set with the result (path will be stored as special://)
+Optional you can specify if you allow image folders to be selected (multiimage or a custom dialog header.
+
+________________________________________________________________________________________________________
+
+#### Strip string
+Can be used to strip/split a string, the results will be stored to a window property.
+
+```
+RunScript(script.skin.helper.service,action=stripstring,splitchar=[splitter text],string=[your string],output=[your window prop]             
+```
+
+Example:
+
+<onload>RunScript(script.skin.helper.service,action=stripstrin,splitchar=.,string=$INFO[System.BuildVersion],output=kodiversion_main)</onload>
+
+The above command will take the Kodi Buildversion Info string and split it on the "." character. The result is the main Kodi version, e.g. "15" or "16".
+You can access the result in your skin as a window property, in the above example kodiversion_main:
+$INFO[kodiversion_main)]
+
+Optional argument: index
+Used to specify which part to return after splitting the string, start counting at 0|
+For example:
+
+<onload>RunScript(script.skin.helper.service,action=stripstrin,splitchar=#,string=this#is#a#test,output=kodiversion_main,index=1)</onload>
+will return "is" in the result
+
+________________________________________________________________________________________________________
+
+
+#### Check if file exists
+```
+RunScript(script.skin.helper.service,action=fileexists,file=[filenamepath],skinstring=[skinstring to store the result],windowprop=[windowprop to store the result])
+```
+This command will check the filesystem if a particular file exists and will write the results to either a skin string or window property.
+If the file exists, the result will be written as EXISTS in the property or skinstring, if it doesn't exist, the property/string will be empty.
+________________________________________________________________________________________________________
+
+
+#### Get percentage of 2 values
+```
+RunScript(script.skin.helper.service,action=getpercentage,count=[count value],total=[total items],skinstring=[skin string to write the result],roundsteps=[optional: round to specific steps])
+```
+This command will allow you to get a percentage of 2 numbers. The result is (rounded without decimals written to a skin string.
+If you want the result to be rounded in blocks (e.g. ), you can provide the optional roundsteps parameter
+________________________________________________________________________________________________________
+
+#### Splash screen / skin intro 
+Can be used to easily provide a splash/intro option to your skin.
+Supports all media files: music, video or photo.
+
+First, set the setting somewhere in your skin settings, for example with this code:
+
+```
+control type="radiobutton">
+    <label>Enable splash screen (photo, video or music)</label>
+    <onclick condition="!Skin.String(SplashScreen)">Skin.SetFile(SplashScreen)</onclick>
+    <onclick condition="Skin.String(SplashScreen)">Skin.Reset(SplashScreen)</onclick>
+    <selected>Skin.String(SplashScreen)</selected>
+</control>
+```
+
+Secondly you have to adjust your Startup.xml from your skin to support the splash intro:
+
+```
+<onload condition="Skin.String(SplashScreen)">RunScript(script.skin.helper.service,action=splashscreen,file=$INFO[Skin.String(SplashScreen)],duration=5)</onload>
+<onload condition="!Skin.String(SplashScreen)">ReplaceWindow($INFO[System.StartupWindow])</onload>         
+```
+
+and you need to add both a videowindow and image control to your startup.xml:
+
+```
+<!-- video control for splash -->
+<control type="videowindow">
+    <width>100%</width>
+    <height>100%</height>
+</control>
+<!-- image control for splash -->
+<control type="image">
+    <width>100%</width>
+    <height>100%</height>
+    <aspectratio>keep</aspectratio>
+    <texture background="true">$INFO[SkinHelper.SplashScreen)]</texture>
+</control>
+```
+
+Offcourse make sure to remove any other references which replaces the window...
+The duration parameter is optional, this will set the amount of seconds that an image will be shown as splash, defaults to 5 seconds if ommitted.
+Music and video files always default to play to the end before closing the splash screen.
+
+
