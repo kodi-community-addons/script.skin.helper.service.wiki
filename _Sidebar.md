@@ -1,7 +1,7 @@
-### Window Properties
-#### [General properties](General-window-properties)
+#### Window Properties
+* **[General properties](General-window-properties)**
 
-#### [Listitem Properties](Listitem-Properties---Common)
+* **[Listitem Properties](Listitem-Properties---Common)**
 * [Common properties](Listitem-Properties---Common)
 * [Video files](ListItem-Properties---Video-files)
 * [All video items](Listitem-Properties---All-video-items)
@@ -12,15 +12,13 @@
 * [Extrafanart](ListItem-Properties---Extrafanart)
 * [Animated Art](Listitem-Properties---Animated-Art)
 * [Studio Logos](Listitem-Properties---Studio-logos)
-
-#### [Widgets Properties](Widget-Properties)
-
-#### [Player Properties](Player-Properties)
+* **[Widgets Properties](Widget-Properties)**
+* **[Player Properties](Player-Properties)**
 _________________
-### Settings
-#### [Settings](Settings)
+#### Settings
+* [Settings](Settings)
 _________________
-### Script features
+#### Script features
 * [Tools](Tools)
 * [Skin Settings](Skin-Settings)
 * [Resource addons tools](Tools-for-resource-addons)
