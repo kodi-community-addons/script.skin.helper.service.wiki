@@ -4,3 +4,4 @@
 * [All video items](Listitem-Properties---All-video-items)
 * [Artwork](Listitem-Properties---Artwork)
 * [Extrafanart](Extrafanart)
+* [Studio Logos](Listitem-Properties---Studio-logos)
