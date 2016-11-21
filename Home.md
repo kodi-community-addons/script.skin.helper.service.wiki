@@ -17,3 +17,15 @@ At the right you will notice a navigation pane linking to all subjects of the wi
 **TIP:**
 
 I try to implement each feature of the script in my own Titan skin. Just browse the source of my Titan code if you need working examples of all stuff this script provides.
+
+____________________
+
+Also check out these other complementary Skin Helper addons:
+
+* [Skin Helper Widgets](https://github.com/marcelveldt/script.skin.helper.widgets) - providing widgets for all kinds of media types
+
+* [Skin Helper Backgrounds](https://github.com/marcelveldt/script.skin.helper.backgrounds) - providing rotating fanart images, wall collections and smart shortcuts
+
+* [Skin Helper Skin Backup](https://github.com/marcelveldt/script.skin.helper.skinbackup) - Allow user to backup skin settings or safe color themes
+
+* [Skin Helper Colorpicker](https://github.com/marcelveldt/script.skin.helper.colorpicker) - Color picker to store color values as skinstrings
