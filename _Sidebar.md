@@ -3,5 +3,5 @@
 * [Video files](ListItem-Properties---Video-files)
 * [All video items](Listitem-Properties---All-video-items)
 * [Artwork](Listitem-Properties---Artwork)
-* [Extrafanart](Extrafanart)
+* [Extrafanart](ListItem-Properties---Extrafanart)
 * [Studio Logos](Listitem-Properties---Studio-logos)
