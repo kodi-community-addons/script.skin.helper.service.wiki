@@ -28,6 +28,7 @@ ________________________________________________________________________________
 ```
 RunScript(script.skin.helper.service,action=showinfo)
 ```
+
 The script contains a workaround to use the DialogVideoInfo.xml from everywhere (e.g. from widgets). This special info dialog is also used by the Special search dialog (see above). As of Kodi Krypton (v17) this workaround is no longer needed as this functionality is available in Kodi natively.
 
 ________________________________________________________________________________________________________
@@ -41,6 +42,7 @@ RunScript(script.skin.helper.service,action=dialogyesno,header[yourheadertext],m
 This command will open Kodi's YesNo dialog with the text you supplied.
 If the user presses YES, the action will be executed you supplied. To provide multiple actions, seperate by |
 You can use any Kodi permitted action. If you also want to specify action(s when the user presses NO, also supplu the NOACTION argument.
+
 ________________________________________________________________________________________________________
 
 
@@ -48,7 +50,9 @@ ________________________________________________________________________________
 ```
 RunScript(script.skin.helper.service,action=dialogok,header=[yourheadertext],message=[your message body])
 ```
+
 This command will open Kodi's dialog OK window with the text you supplied
+
 ________________________________________________________________________________________________________
 
 
@@ -56,7 +60,9 @@ ________________________________________________________________________________
 ```
 RunScript(script.skin.helper.service,action=textviewer,header=[yourheadertext],message=[your message body])
 ```
+
 This command will open Kodi's TextViewer window with the text you supplied.
+
 ________________________________________________________________________________________________________
 
 #### Youtube search
@@ -88,13 +94,13 @@ RunScript(script.skin.helper.service,action=searchyoutube,title=$INFO[ListItem.A
 ________________________________________________________________________________________________________
 
 
-
 #### Busy spinner selector
 Allows the user to select a busy spinner from some predefined ones in your skin. It supports both multiimage (folder with images and single image (.gif spinners. The user can provide his own texture(s or select from predefined spinners in the skin.
 
 ```
-RunScript(script.skin.helper.service,action=busytexture             
+RunScript(script.skin.helper.service,action=busytexture)             
 ```
+
 The script fills this Skin Strings after selection: 
 SkinHelper.SpinnerTexture.label --> the name of the selected busy texture
 SkinHelper.SpinnerTexture.Path --> The full path of the selected busy texture
@@ -103,7 +109,7 @@ SkinHelper.SpinnerTexture.Path --> The full path of the selected busy texture
 - Make sure to create a directory "busy_spinners" in your skin's extras folder.
 - Inside that directory you can put subdirectories for multimage spinners or just gif files in the root.
 
-Instead of supplying the busyspinners in your skin, the script can also use a Kodi image resource addon.
+Instead of supplying the busyspinners in your skin, the script can also use a Kodi image resource addon (resource.images.busyspinners.*)
 
 #####To use the busy texture
 Make sure that you use a multiimage control in DialogBusy.xml. Example code:
@@ -167,7 +173,7 @@ Also when a skin backup is made by using this script's backup feature, the image
 RunScript(script.skin.helper.service,action=saveskinimage,skinstring=[THE SKIN STRING TO SET],multi=[OPTIONAL: true/false],header=[OPTIONAL: header for select window]             
 ```
 You must supply the name of the skin string that must be set with the result (path will be stored as special://)
-Optional you can specify if you allow image folders to be selected (multiimage or a custom dialog header.
+Optional you can specify if you allow image folders to be selected (multiimage) or a custom dialog header.
 
 ________________________________________________________________________________________________________
 
@@ -180,9 +186,9 @@ RunScript(script.skin.helper.service,action=stripstring,splitchar=[splitter text
 
 Example:
 
-<onload>RunScript(script.skin.helper.service,action=stripstrin,splitchar=.,string=$INFO[System.BuildVersion],output=kodiversion_main)</onload>
+<onload>RunScript(script.skin.helper.service,action=stripstring,splitchar=.,string=$INFO[System.BuildVersion],output=kodiversion_main)</onload>
 
-The above command will take the Kodi Buildversion Info string and split it on the "." character. The result is the main Kodi version, e.g. "15" or "16".
+The above command will take the Kodi Buildversion Info string and split it on the "." character. The result is the main Kodi version, e.g. "16" or "17".
 You can access the result in your skin as a window property, in the above example kodiversion_main:
 $INFO[kodiversion_main)]
 
@@ -190,8 +196,11 @@ Optional argument: index
 Used to specify which part to return after splitting the string, start counting at 0|
 For example:
 
-<onload>RunScript(script.skin.helper.service,action=stripstrin,splitchar=#,string=this#is#a#test,output=kodiversion_main,index=1)</onload>
+<onload>RunScript(script.skin.helper.service,action=stripstring,splitchar=#,string=this#is#a#test,output=kodiversion_main,index=1)</onload>
 will return "is" in the result
+
+
+If you want to split on a space, use [SPACE] at stripchar
 
 ________________________________________________________________________________________________________
 
