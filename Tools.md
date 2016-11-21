@@ -59,16 +59,6 @@ RunScript(script.skin.helper.service,action=textviewer,header=[yourheadertext],m
 This command will open Kodi's TextViewer window with the text you supplied.
 ________________________________________________________________________________________________________
 
-#### Color Picker
-
-Moved to seperate addon.
-
-See: https://github.com/marcelveldt/script.skin.helper.colorpicker
-
-For backwards compatability the colorpicker method can still be called on this main addon.
-This behaviour might change in the future.
-
-
 #### Youtube search
 Shows a selectdialog with all searchresults found by the Youtube plugin, for example to search for trailers in DialogVideoInfo.xml.
 The benefit of that is that user stays in the same window and is not moved away from the library to the youtube plugin.
