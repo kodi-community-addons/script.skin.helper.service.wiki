@@ -55,7 +55,8 @@ NOTES:
 
 ____________________________
 
-#### Check resource addons```
+#### Check resource addons
+```
 RunScript(RunScript(script.skin.helper.service,action=CHECKRESOURCEADDONS,ADDONSLIST=WeatherIconPack;resource.images.weathericons;Weather Icons|WeatherFanArtPack;resource.images.weatherfanart;Weather FanArt|StudioLogos;resource.images.studios;Studio Logos))        
 ```
 Usefull in the scenario where your skin depends on several resource addons but you don't want to be forced to enforce defaults and set them as dependencies in your skin's addon.xml
