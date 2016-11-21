@@ -7,6 +7,7 @@
 * [Video files](ListItem-Properties---Video-files)
 * [All video items](Listitem-Properties---All-video-items)
 * [Movie sets](Listitem-Properties---Movie-sets)
+* [Tv Shows](Listitem-Properties---Tvshows)
 * [Music](Listitem-Properties---Music-items)
 * [PVR](Listitem-Properties---PVR)
 * [Artwork](Listitem-Properties---Artwork)
