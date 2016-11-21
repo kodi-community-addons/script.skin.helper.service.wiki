@@ -16,3 +16,5 @@
 * [Studio Logos](Listitem-Properties---Studio-logos)
 
 #### [Use properties for widgets](Widget-Properties)
+
+#### [Use properties for player](Player-Properties)
