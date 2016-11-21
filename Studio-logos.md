@@ -5,7 +5,11 @@ If the listitem has multiple studios it will return the logo from the first stud
 This will prevent you from having to sort out that logic yourself in your skin.
 
 
-Note: You must set the path where the images can be found in a skin string: SkinHelper.StudioLogos.Path
+**NOTE:**
+You must set the path where the images can be found in a skin string: 
+
+**SkinHelper.StudioLogos.Path**
+
 This path can be a Kodi resource addon or just a path on the filesystem.
 
 
