@@ -7,21 +7,90 @@ The script is controlled by the skinner through skin settings to allow the skinn
 
 Important settings:
 
-| setting name 		| how to set 		| description                           |
-|:-------------- | :--------------- | :---------------------------------------- |
-|SkinHelper.EnableExtraFanart| Skin.ToggleSetting(SkinHelper.EnableExtraFanart)	| enables the extrafanart background scanner |
-|SkinHelper.StudioLogos.Path | Skin.SetString(SkinHelper.StudioLogos.Path,[PATH])| if you want the user (or yourself as skinner) to be able to set the path to the studio logos. This path can be a folder on disk or a path to a Kodi Image resource addon|
-|SkinHelper.ShowInfoAtPlaybackStart	| Skin.SetNumeric(SkinHelper.ShowInfoAtPlaybackStart)	| Show OSD info panel at playback start for number of seconds (0 or empty disables this |
-|SkinHelper.AutoCloseVideoOSD	| Skin.SetNumeric(SkinHelper.AutoCloseVideoOSD)	| Auto close the Video OSD panel when activated by the user after number of seconds (0 or empty disables this |
-|SkinHelper.AutoCloseMusicOSD	| Skin.SetNumeric(SkinHelper.AutoCloseMusicOSD)	| Auto close the Music OSD panel when activated by the user after number of seconds (0 or empty disables this |
-|SkinHelper.RandomFanartDelay	| Skin.SetNumeric(SkinHelper.RandomFanartDelay)	| Sets the time in seconds for the interval of the rotating backgrounds provided by the script (0 or empty disable the backgrounds by this script completely |
-|SkinHelper.CustomPicturesBackgroundPath	| Skin.SetPath(SkinHelper.CustomPicturesBackgroundPath)	| Sets a custom path from which the global pictures background should be pulled from. (when empty uses all picture sources |
-|SmartShortcuts.playlists | Skin.SetBool(SmartShortcuts.playlists | Enable smart shortcuts for Kodi playlists |
-|SmartShortcuts.favorites | Skin.SetBool(SmartShortcuts.favorites | Enable smart shortcuts for Kodi favorites |
-|SmartShortcuts.plex | Skin.SetBool(SmartShortcuts.plex | Enable smart shortcuts for plexbmc addon |
-|SmartShortcuts.emby | Skin.SetBool(SmartShortcuts.emby | Enable smart shortcuts for emby addon |
-|SmartShortcuts.netflix | Skin.SetBool(SmartShortcuts.netflix | Enable smart shortcuts for flix2kodi addon |
-|SkinHelper.EnableAddonsLookups	| Skin.ToggleSetting(SkinHelper.EnableAddonsLookups)	| enables the background scanner for addons artwork and additional properties |
-|SkinHelper.EnablePVRThumbs	| Skin.ToggleSetting(SkinHelper.EnablePVRThumbs)	| enables the background scanner for PVR artwork |
-|SkinHelper.DisableScreenSaverOnFullScreenMusic	| Skin.ToggleSetting(SkinHelper.DisableScreenSaverOnFullScreenMusic)	| will temporary disable the Kodi screensaver on fullscreen music playback |
+### SkinHelper.EnableExtraFanart
+enables the extrafanart background scanner
+
+> Skin.ToggleSetting(SkinHelper.EnableExtraFanart)
+
+________________________________________________________________________________________________________
+
+
+### SkinHelper.StudioLogos.Path
+Used to automatically provide the studiologo as window property. Skinstring must be set to the path to the studio logos. This path can be a folder on disk or a path to a Kodi Image resource addon.
+For example use the Resource addon select tool to set the path of this skin string.
+
+> Skin.SetPath(SkinHelper.StudioLogos.Path)
+
+________________________________________________________________________________________________________
+
+
+### SkinHelper.ShowInfoAtPlaybackStart
+Show OSD info panel at playback start for number of seconds (0 or empty disables this)
+
+> Skin.SetNumeric(SkinHelper.ShowInfoAtPlaybackStart)
+
+________________________________________________________________________________________________________
+
+
+### SkinHelper.AutoCloseVideoOSD
+Auto close the Video OSD panel when activated by the user after number of seconds (0 or empty disables this)
+
+> Skin.SetNumeric(SkinHelper.AutoCloseVideoOSD)
+
+________________________________________________________________________________________________________
+
+
+### SkinHelper.AutoCloseMusicOSD
+Auto close the Music OSD panel when activated by the user after number of seconds (0 or empty disables this)
+
+> Skin.SetNumeric(SkinHelper.AutoCloseMusicOSD)
+
+________________________________________________________________________________________________________
+
+
+### SkinHelper.EnablePVRThumbs
+Enables the scraper for PVR artwork/metadata. 
+See: https://github.com/marcelveldt/script.skin.helper.service/wiki/Listitem-Properties---PVR
+
+> Skin.SetBool(SkinHelper.EnablePVRThumbs)
+
+________________________________________________________________________________________________________
+
+
+
+### SkinHelper.EnableMusicArt
+Enables the scraper for Music artwork/metadata. 
+See: https://github.com/marcelveldt/script.skin.helper.service/wiki/Listitem-Properties---Music-items
+
+> Skin.SetBool(SkinHelper.EnableMusicArt)
+
+________________________________________________________________________________________________________
+
+
+
+### SkinHelper.EnableExtendedArt
+Enables the scraper for rich artwork (if not found in Kodi database). For example to have full artwork available for a movie in the plex or netflix addon. 
+See: https://github.com/marcelveldt/script.skin.helper.service/wiki/Listitem-Properties---Artwork
+
+> Skin.SetBool(SkinHelper.EnableMusicArt)
+
+________________________________________________________________________________________________________
+
+
+### SkinHelper.EnableAnimatedPosters
+Enables the scraper for animated artwork.
+See: https://github.com/marcelveldt/script.skin.helper.service/wiki/Listitem-Properties---Animated-Art
+
+> Skin.SetBool(SkinHelper.EnableMusicArt)
+
+________________________________________________________________________________________________________
+
+
+### SkinHelper.DisableScreenSaverOnFullScreenMusic
+Will temporary disable the Kodi screensaver on fullscreen music playback
+
+> Skin.SetBool(SkinHelper.DisableScreenSaverOnFullScreenMusic)
+
+________________________________________________________________________________________________________
+
 
