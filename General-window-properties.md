@@ -1,3 +1,11 @@
+*Some general/generic Window properties.*
+
+A few informative Window Properties providing media totals and skin information.
+
+
+>Usage: $INFO[Window(Home).Property(NAME-OF-PROPERTY)]
+
+
 | property 			| description |
 |:-----------------------------	| :----------- |
 |SkinHelper.skinTitle | your skin name including the version |
