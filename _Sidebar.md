@@ -1,6 +1,9 @@
 ### [Settings](Settings)
 
-### [Listitem Properties](Listitem-Properties---Common)
+## Window Properties
+### [General properties](General-window-properties)
+
+## [Listitem Properties](Listitem-Properties---Common)
 * [Common properties](Listitem-Properties---Common)
 * [Video files](ListItem-Properties---Video-files)
 * [All video items](Listitem-Properties---All-video-items)
@@ -11,3 +14,4 @@
 * [Extrafanart](ListItem-Properties---Extrafanart)
 * [Animated Art](Listitem-Properties---Animated-Art)
 * [Studio Logos](Listitem-Properties---Studio-logos)
+
