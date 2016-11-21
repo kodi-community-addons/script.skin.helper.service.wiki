@@ -21,5 +21,6 @@ _________________
 #### [Settings](Settings)
 _________________
 ### Script features
-#### [Tools](Tools)
-#### [Skin Settings](Skin-Settings)
+* [Tools](Tools)
+* [Skin Settings](Skin-Settings)
+* [Resource addons tools](Tools-for-resource-addons)
