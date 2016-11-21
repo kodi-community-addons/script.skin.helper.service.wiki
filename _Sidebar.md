@@ -1,5 +1,3 @@
-### [Settings](Settings)
-
 ### Window Properties
 #### [General properties](General-window-properties)
 
@@ -18,3 +16,9 @@
 #### [Use properties for widgets](Widget-Properties)
 
 #### [Use properties for player](Player-Properties)
+
+### Settings
+#### [Settings](Settings)
+
+### Script features
+#### [Tools](Tools)
