@@ -1,4 +1,5 @@
 #### Window Properties
+
 * **[General properties](General-window-properties)**
 
 * **[Listitem Properties](Listitem-Properties---Common)**
@@ -16,9 +17,12 @@
 * **[Player Properties](Player-Properties)**
 _________________
 #### Settings
+
 * [Settings](Settings)
+
 _________________
 #### Script features
+
 * [Tools](Tools)
 * [Skin Settings](Skin-Settings)
 * [Resource addons tools](Tools-for-resource-addons)
