@@ -27,13 +27,13 @@ If the selected listitem in the videolibrary is a movie set, some additional win
 | SkinHelper.ListItem.X.Year | Year of Movie X in the set |
 | SkinHelper.ListItem.X.DBID | DBID of Movie X in the set |
 | SkinHelper.ListItem.X.Duration | Duration of Movie X in the set |
-| SkinHelper.ListItem.X.Poster | Poster image of Movie X in the set |
-| SkinHelper.ListItem.X.FanArt | FanArt image of Movie X in the set |
-| SkinHelper.ListItem.X.Landscape | Landscape image of Movie X in the set |
-| SkinHelper.ListItem.X.Banner | Banner image of Movie X in the set |
-| SkinHelper.ListItem.X.DiscArt | DiscArt image of Movie X in the set |
-| SkinHelper.ListItem.X.ClearLogo | Clearlogo image of Movie X in the set |
-| SkinHelper.ListItem.X.ClearArt | ClearArt image of Movie X in the set |
+| SkinHelper.ListItem.X.Art.Poster | Poster image of Movie X in the set |
+| SkinHelper.ListItem.X.Art.FanArt | FanArt image of Movie X in the set |
+| SkinHelper.ListItem.X.Art.Landscape | Landscape image of Movie X in the set |
+| SkinHelper.ListItem.X.Art.Banner | Banner image of Movie X in the set |
+| SkinHelper.ListItem.X.Art.DiscArt | DiscArt image of Movie X in the set |
+| SkinHelper.ListItem.X.Art.ClearLogo | Clearlogo image of Movie X in the set |
+| SkinHelper.ListItem.X.Art.ClearArt | ClearArt image of Movie X in the set |
 | SkinHelper.ListItem.X.AspectRatio | AspectRatio of Movie X in the set |
 | SkinHelper.ListItem.X.Resolution | Resolution of Movie X in the set |
 | SkinHelper.ListItem.X.Codec | Codec of Movie X in the set |
