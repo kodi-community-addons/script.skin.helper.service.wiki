@@ -20,7 +20,7 @@ If the selected listitem in the videolibrary is a movie set, some additional win
 | SkinHelper.ListItem.Count | Total movies in the set |
 | SkinHelper.ListItem.WatchedCount | Total watched movies in the set |
 | SkinHelper.ListItem.UnWatchedCount | Total unwatched movies in the set |
-| SkinHelper.ListItem.ExtraFanArtPath | Rotating fanart images from movies in the set |
+| SkinHelper.ListItem.Art.ExtraFanart| Rotating fanart images from movies in the set |
 | SkinHelper.ListItem.X.Title | Title of Movie X in the set |
 | SkinHelper.ListItem.X.Plot | Plot of Movie X in the set |
 | SkinHelper.ListItem.X.Rating | Rating of Movie X in the set |
