@@ -120,12 +120,10 @@ http://localhost:52307/getanimatedposter&amp;imdbid=$INFO[Listitem.IMDBNumber]&a
 
 ##### Webservice optional paramameters
 
-* fallback --> Allows you to set a fallback image if no image was found.
-
+* fallback --> Allows you to set a fallback image if no image was found. 
 For example &amp;fallback=$INFO[ListItem.Thumb]
 
 * refresh --> By default the textures are cached by Kodi's texture cache which can be sticky when the underlying image was changed. Use an refresh param to force refresh.
-
 For example &amp;refresh=$INFO[System.Time(hh)]
 
 * json=true --> If this parameter is given, the result will be sent as json and not as image. This comes in handy when other addons want to use the images provided by skinhelper. NOTE to addon devs: For more flexibility you should check out the Kodi module script.module.skin.helper.artutils
