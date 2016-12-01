@@ -128,3 +128,4 @@ For example &amp;fallback=$INFO[ListItem.Thumb]
 
 For example &amp;refresh=$INFO[System.Time(hh)]
 
+* json=true --> If this parameter is given, the result will be sent as json and not as image. This comes in handy when other addons want to use the images provided by skinhelper. NOTE to addon devs: For more flexibility you should check out the Kodi module script.module.skin.helper.artutils
