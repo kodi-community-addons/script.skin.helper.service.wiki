@@ -31,7 +31,7 @@ If you need to refresh a widget automatically after the library is changed or af
 For example:
 
 ```
-plugin://myvideoplugin/episodes/?latest&amp;reload=$INFO[widgetreload-episodes)]
+plugin://myvideoplugin/episodes/?latest&amp;reload=$INFO[Window(Home).Property(widgetreload-episodes)]
 ```
 
 | property 			| description |
