@@ -29,9 +29,9 @@ Attributes for the XML:
 * id: name of the setting, required attribute
 * value: the value that should be written when selecting this value, required attribute
 * label: label for the option (will also be written to setting.label), required attribute
-* condition: any kodi condition syntax to make the option show up or not, optional but attribute must be present in the xml
-* icon: icon to show in dialogselect, optional but attribute must be present in the xml
-* description: description to show in dialogselect (label2), optional but attribute must be present in the xml
+* condition: any kodi condition syntax to make the option show up or not, optional attribute 
+* icon: icon to show in dialogselect, optional attribute 
+* description: description to show in dialogselect (label2), optional attribute 
 * default: if set to "true" this will be the default value for your skin (will be set at skin startup/change/update), you may use a visibility condition instead of true
 
 
