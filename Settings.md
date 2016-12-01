@@ -19,8 +19,7 @@ ________________________________________________________________________________
 Used to automatically provide the studiologo as window property. Skinstring must be set to the path to the studio logos. This path can be a folder on disk or a path to a Kodi Image resource addon.
 For example use the Resource addon select tool to set the path of this skin string.
 
-> Skin.SetPath(SkinHelper.StudioLogos.Path)
-
+> RunScript(script.skin.helper.service,action=setresourceaddon,skinstring=SkinHelper.StudioLogos,addontype=resource.images.studios)
 ________________________________________________________________________________________________________
 
 
