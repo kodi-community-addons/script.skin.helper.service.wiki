@@ -1,5 +1,5 @@
 ### Properties available for all video file items
-These properties are available for playable videos only (musicvideos, movies, episodes)
+These properties are available for in-library playable videos only (musicvideos, movies, episodes)
 
 | property | description | 
 |:-------- | :---------- |
