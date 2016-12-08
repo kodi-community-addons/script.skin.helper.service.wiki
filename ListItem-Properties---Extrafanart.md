@@ -10,4 +10,4 @@ Extrafanart is available (if available on disk or scraped online) for all media 
 | property | description | 
 |:-------- | :---------- 
 |SkinHelper.ListItem.Art.ExtraFanArt | Extrafanart path for the listitem | 
-|SkinHelper.ListItem.Art.ExtraFanArt.X | Extrafanart image X, Start counting from 0 | 
+|SkinHelper.ListItem.Art.FanArt.X | Extrafanart image X, Start counting from 0 | 
