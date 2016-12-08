@@ -14,13 +14,16 @@ The music library properties are only filled if the feature is enabled:
 | property 			| description |
 | :----------------------------	| :----------- |
 | SkinHelper.ListItem.Art.Banner | Will return the Artist's banner image for the current selected item in the list. |
+| SkinHelper.ListItem.Art.Banners | Will return all banner images as a special path to use with multiimage |
 | SkinHelper.ListItem.Art.FanArt | Will return the Artist's fanart image for the current selected item in the list. |
 | SkinHelper.ListItem.Art.ClearLogo | Will return the Artist's logo image for the current selected item in the list. |
+| SkinHelper.ListItem.Art.ClearLogos | Will return all clearlogo images as a special path to use with multiimage |
 | SkinHelper.ListItem.Art.DiscArt | Will return the Album's cd art image for the current selected item in the list. |
 | SkinHelper.ListItem.Art.ExtraFanArt | Will return the ExtraFanArt path (if exists for the current selected item in the list, to be used in a multiimage control. |
 | SkinHelper.ListItem.Art.Thumb | Returns the album thumb image if exist, fallback to artist image |
 | SkinHelper.ListItem.Art.AlbumThumb | Returns the album thumb image |
 | SkinHelper.ListItem.Art.ArtistThumb | Returns the artist thumb image |
+| SkinHelper.ListItem.Art.Thumbs | Will return all thumb images as a special path to use with multiimage |
 | SkinHelper.ListItem.Plot | Returns the album's description or if empty the artist info. Can be used at both album- and songlevel.  |
 | SkinHelper.ListItem.Tracks | Returns all tracks for the selected album, separated by / (kodi default) |
 | SkinHelper.ListItem.Tracks.Formatted | Same as Tracklist, but prefixed with a • character and each track on a newline|
