@@ -9,6 +9,8 @@ All the same conditions apply as for the normal listitem-based variants, meaning
 
 Example:
 
-Get Poster image for the currently playing movie (it doesn't matter if it's a movie on disk, broadcast on PVR or addon):
+Get Clearlogo image for the currently playing video (if existing and if lookups are enabled):
 
-$INFO[Window(Home).Property(SkinHelper.Player.Art.Poster)]
+$INFO[Window(Home).Property(SkinHelper.Player.Art.Clearlogo)]
+
+Note: The window properties will only be filled if the background scraper from this script actually is enabled and did find artwork. You should use the default Kodi provided Window properties by default and use the Window properties as fallback.
