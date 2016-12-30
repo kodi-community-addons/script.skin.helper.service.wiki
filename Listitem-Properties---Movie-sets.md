@@ -3,7 +3,8 @@ If the selected listitem in the videolibrary is a movie set, some additional win
 
 | property 			| description |
 | :----------------------------	| :----------- |
-| SkinHelper.ListItem.Title | All titles in the movie set, separated by [CR] |
+| SkinHelper.ListItem.Title | The name of the movieset |
+| SkinHelper.ListItem.Titles | All titles in the movie set, separated by [CR] |
 | SkinHelper.ListItem.Runtime | Total runtime (in minutes of the movie set |
 | SkinHelper.ListItem.Duration | Formatted duration hours:minutes of the movieset total runtime |
 | SkinHelper.ListItem.Duration.Hours | Only the hours part of the formatted duration |
@@ -15,8 +16,10 @@ If the selected listitem in the videolibrary is a movie set, some additional win
 | SkinHelper.ListItem.Studio | All studios of the movies in the set |
 | SkinHelper.ListItem.Years | All years of the movies in the set |
 | SkinHelper.ListItem.Year | Year of first movie - Year of last movie |
-| SkinHelper.ListItem.Plot | Plot for the set provided by TMDB - falls back to plot based on all movies |
-| SkinHelper.ListItem.ExtendedPlot | Plots of all movies combined with movie title info |
+| SkinHelper.ListItem.Plot | Plot for the set provided by TMDB |
+| SkinHelper.ListItem.Plots | plot based on all movies |
+| SkinHelper.ListItem.ExtendedPlot | Plot of the set combined with movie titles |
+| SkinHelper.ListItem.ExtendedPlots | Plots of all movies combined with movie title info |
 | SkinHelper.ListItem.Totalmovies | Total movies in the set as provided by TMDB |
 | SkinHelper.ListItem.Count | Total movies in the set (in kodi db) |
 | SkinHelper.ListItem.WatchedCount | Total watched movies in the set |
