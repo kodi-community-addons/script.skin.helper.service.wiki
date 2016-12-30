@@ -15,11 +15,13 @@ If the selected listitem in the videolibrary is a movie set, some additional win
 | SkinHelper.ListItem.Studio | All studios of the movies in the set |
 | SkinHelper.ListItem.Years | All years of the movies in the set |
 | SkinHelper.ListItem.Year | Year of first movie - Year of last movie |
-| SkinHelper.ListItem.Plot | All plots of the movies in the set |
-| SkinHelper.ListItem.ExtendedPlot | Plots combined with movie title info |
-| SkinHelper.ListItem.Count | Total movies in the set |
+| SkinHelper.ListItem.Plot | Plot for the set provided by TMDB - falls back to plot based on all movies |
+| SkinHelper.ListItem.ExtendedPlot | Plots of all movies combined with movie title info |
+| SkinHelper.ListItem.Totalmovies | Total movies in the set as provided by TMDB |
+| SkinHelper.ListItem.Count | Total movies in the set (in kodi db) |
 | SkinHelper.ListItem.WatchedCount | Total watched movies in the set |
 | SkinHelper.ListItem.UnWatchedCount | Total unwatched movies in the set |
+| SkinHelper.ListItem.Art.X| Artwork for the set provided by tmdb/fanarttv (replace X with arttype) |
 | SkinHelper.ListItem.Art.ExtraFanart| Rotating fanart images from movies in the set |
 | SkinHelper.ListItem.X.Title | Title of Movie X in the set |
 | SkinHelper.ListItem.X.Plot | Plot of Movie X in the set |
