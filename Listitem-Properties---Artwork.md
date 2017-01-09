@@ -15,8 +15,11 @@ In that case, artwork is automatically retrieved from fanart.tv and the window p
 | property | description | 
 |:-------- | :---------- 
 |SkinHelper.ListItem.Art.Thumb | thumb image | 
+|SkinHelper.ListItem.Art.Fanart| fanartimage | 
 |SkinHelper.ListItem.Art.Poster | Poster image | 
+|SkinHelper.ListItem.Art.Posters | Poster images (use with multiimage control) | 
 |SkinHelper.ListItem.Art.Clearlogo | Clearlogo image | 
+|SkinHelper.ListItem.Art.Clearlogos| Clearlogo images (use with multiimage control) | 
 |SkinHelper.ListItem.Art.Clearart | Clearart image | 
 |SkinHelper.ListItem.Art.Landscape | Landscape image | 
 |SkinHelper.ListItem.Art.Clearlogo | Clearlogo image | 
