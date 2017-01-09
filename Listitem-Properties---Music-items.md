@@ -36,4 +36,4 @@ The music library properties are only filled if the feature is enabled:
 | SkinHelper.ListItem.AlbumsArtist | Returns the albums (without compilations for the selected artist |
 | SkinHelper.ListItem.AlbumsCompilationsCount | Returns the number of compilation albums the artist appears on for the selected artist |
 | SkinHelper.ListItem.AlbumsCompilations | Returns the compilation albums the artist appears on for the selected artist |
-
+| SkinHelper.ListItem.Duration | Returns the total duration of all songs of the album in minutes |
