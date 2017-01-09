@@ -71,7 +71,7 @@ ________________________________________________________________________________
 Enables the scraper for rich artwork (if not found in Kodi database). For example to have full artwork available for a movie in the plex or netflix addon. 
 See: https://github.com/marcelveldt/script.skin.helper.service/wiki/Listitem-Properties---Artwork
 
-> Skin.SetBool(SkinHelper.EnableMusicArt)
+> Skin.SetBool(SkinHelper.EnableExtendedArt)
 
 ________________________________________________________________________________________________________
 
@@ -80,7 +80,7 @@ ________________________________________________________________________________
 Enables the scraper for animated artwork.
 See: https://github.com/marcelveldt/script.skin.helper.service/wiki/Listitem-Properties---Animated-Art
 
-> Skin.SetBool(SkinHelper.EnableMusicArt)
+> Skin.SetBool(SkinHelper.EnableAnimatedPosters)
 
 ________________________________________________________________________________________________________
 
