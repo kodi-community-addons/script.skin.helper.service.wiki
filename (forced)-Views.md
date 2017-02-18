@@ -50,6 +50,12 @@ NOTE: If you have views that should not be disabled by the user (e.g. your fallb
 ```xml
 <view id="List" value="50" languageid="31443" type="all" excludefromdisable="true"/>
 ```
+
+NOTE 2: By default the enable/disable view dialog will use the DialogSelect list 3, the simple list without any thumbs and with checkboxes. If you add checkboxes to the list with ID 6 of Dialogselect you can use the rich layout with thumbs. In that case enable the rich layout for the dialog:
+
+```
+RunScript(script.skin.helper.service,action=enableviews,richlayout=true             
+```
 ________________________________________________________________________________________________________
 
 
