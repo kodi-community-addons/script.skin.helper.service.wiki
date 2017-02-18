@@ -19,7 +19,10 @@ value = the skin view ID.
 languageid = localized label ID.
 type = the type of content the view is suitable for, use "all" to support all types. 
 
-Supported types are currently: movies,setmovies,tvshows,musicvideos,seasons,sets,episodes,artists,albums,songs,tvchannels,tvrecordings,programs,pictures
+Supported types are currently: movies, setmovies, tvshows, musicvideos, seasons, sets, episodes, artists, albums, songs, tvchannels, tvrecordings, programs, pictures.
+
+If you want to specify "all but.." use the following syntax: "all, !episodes". In that example the view is suitable for all types except episodes.
+
 
 Note: If you want a thumbnail of the view displayed in the select dialog, you need to create some small screenshots of your views and place them in your skin's extras folder:
 - in your skin\extras folder, create a subfolder "viewthumbs"
@@ -39,6 +42,13 @@ The name of the Skin String that will be set by the script is: SkinHelper.View.D
 Example: 
 ```xml
 <include condition="!Skin.HasSetting(SkinHelper.View.Disabled.55)">View_55_BannerList</include>
+```
+
+
+NOTE: If you have views that should not be disabled by the user (e.g. your fallback list), add the excludefromdisable attribute to a view and set it's value to true:
+
+```xml
+<view id="List" value="50" languageid="31443" type="all" excludefromdisable="true"/>
 ```
 ________________________________________________________________________________________________________
 
@@ -106,7 +116,7 @@ the above example can off course be extended with other view types, such as pvr 
 Example code to use for your views visibility conditions:
 ```xml
 <control type="panel" id="51">
-	<visible>StringCompare(SkinHelper.ForcedView),53 | IsEmpty(SkinHelper.ForcedView))</visible>
+	<visible>StringCompare(Window(Home).Property(SkinHelper.ForcedView),53) | IsEmpty(Window(Home).Property(SkinHelper.ForcedView)))</visible>
 </control>
 ```
 Note: The forced view visibility condition has to be added to all view controls in order to work properly. The ForcedView window property will only be set if you have set this bool to true in your skin: SkinHelper.ForcedViews.Enabled
