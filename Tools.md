@@ -36,7 +36,7 @@ ________________________________________________________________________________
 #### Yes/No Dialog (dialogYesNo)
 
 ```
-RunScript(script.skin.helper.service,action=dialogyesno,header[yourheadertext],message=[your message body],yesaction=[action for yes],noaction=[optional action for no])
+RunScript(script.skin.helper.service,action=dialogyesno,header=[yourheadertext],message=[your message body],yesaction=[action for yes],noaction=[optional action for no])
 ```
 
 This command will open Kodi's YesNo dialog with the text you supplied.
