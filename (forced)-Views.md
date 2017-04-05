@@ -2,7 +2,7 @@ ________________________________________________________________________________
 
 #### Views selector
 ```
-RunScript(script.skin.helper.service,action=setview               
+RunScript(script.skin.helper.service,action=setview)              
 ```
 This feature shows the user a select dialog with all the views that are available. This replaces the default "toggle" button in the MyXXNav.xml windows. Note that you must create a views.xml file in your skin's extras folder. The selection dialog is built from that views.xml file and auto checks the visibility conditions so a view will only be shown if it's suitable for the current media content.
 
