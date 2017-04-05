@@ -71,7 +71,7 @@ The benefit of that is that user stays in the same window and is not moved away 
 You can supply a searchphrase to the script and optionally provide a label for the header in the DialogSelect.
 
 ```
-RunScript(script.skin.helper.service,action=searchyoutube,title=[SEARCHPHRASE],header=[HEADER FOR THE DIALOGSELECT]
+RunScript(script.skin.helper.service,action=searchyoutube,title=[SEARCHPHRASE],header=[HEADER FOR THE DIALOGSELECT])
 ```
 
 TIP: The results of the script displayed in DialogSelect.xml will have the label2 of the ListItem set to the description.
