@@ -89,7 +89,7 @@ example 1: Search for trailers in DialogVideoInfo.xml
 example 2: Search for artist videos in DialogAlbumInfo.xml
 
 ```
-RunScript(script.skin.helper.service,action=searchyoutube,title=$INFO[ListItem.Artist], header=Videos for $INFO[ListItem.Artist]             
+RunScript(script.skin.helper.service,action=searchyoutube,title=$INFO[ListItem.Artist], header=Videos for $INFO[ListItem.Artist])            
 ```
 ________________________________________________________________________________________________________
 
@@ -132,7 +132,7 @@ ________________________________________________________________________________
 Can be used to set/unset a specific Kodi system setting (boolean).
 
 ```
-RunScript(script.skin.helper.service,action=togglekodisetting,setting=[NAME OF THE SETTING IN GUISETTINGS]             
+RunScript(script.skin.helper.service,action=togglekodisetting,setting=[NAME OF THE SETTING IN GUISETTINGS])           
 ```
 You must supply the name of the setting as can be found in guisettings.xml or the Json API
 
