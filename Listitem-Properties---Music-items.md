@@ -37,3 +37,9 @@ The music library properties are only filled if the feature is enabled:
 | SkinHelper.ListItem.AlbumsCompilationsCount | Returns the number of compilation albums the artist appears on for the selected artist |
 | SkinHelper.ListItem.AlbumsCompilations | Returns the compilation albums the artist appears on for the selected artist |
 | SkinHelper.ListItem.Duration | Returns the total duration of all songs of the album in minutes |
+| SkinHelper.ListItem.LastFM.listeners | No of listeners for this artist/album on LastFM |
+| SkinHelper.ListItem.LastFM.playcount | No of plays for this artist/album on LastFM |
+| SkinHelper.ListItem.LastFM.tags | Tags for this artist/album on LastFM |
+| SkinHelper.ListItem.LastFM.similarartists| Similar artists from LastFM for this artist |
+| SkinHelper.ListItem.LastFM.similarartists.X.name | Name of similar artist X (replace X with count starting from zero) |
+| SkinHelper.ListItem.LastFM.similarartists.X.thumb | Thumb of similar artist X (replace X with count starting from zero) |
