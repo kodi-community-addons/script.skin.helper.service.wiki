@@ -30,6 +30,7 @@ Besides all normal properties, the following additional properties will be avail
 |SkinHelper.ListItem.NextEpisode.Rating | Rating of the next airing episode |
 |SkinHelper.ListItem.NextEpisode.Airdate | Airdate of the next airing episode |
 |SkinHelper.ListItem.NextEpisode.Airdate.label | Combination of label and airdate |
+|SkinHelper.ListItem.NextEpisode.Airdate.long | Long version of the airdate |
 |SkinHelper.ListItem.LastEpisode.Title | Title of the last aired episode for this series |
 |SkinHelper.ListItem.LastEpisode.Label | Label (season+episode + title) of thelast aired episode |
 |SkinHelper.ListItem.LastEpisode.Plot | Plot of the last aired episode |
