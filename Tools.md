@@ -152,7 +152,7 @@ ________________________________________________________________________________
 Can be used to set a specific Kodi system setting (boolean/string/int).
 
 ```
-RunScript(script.skin.helper.service,action=setkodisetting,setting=[NAME OF THE SETTING IN GUISETTINGS],value=[VALUE FOR THE SETTING]             
+RunScript(script.skin.helper.service,action=setkodisetting,setting=[NAME OF THE SETTING IN GUISETTINGS],value=[VALUE FOR THE SETTING])          
 ```
 You must supply the name of the setting as can be found in guisettings.xml or the Json API and the value.
 
@@ -170,7 +170,7 @@ The method in this script will save the image that the user selects to the skin'
 Also when a skin backup is made by using this script's backup feature, the image will also be copied.
 
 ```
-RunScript(script.skin.helper.service,action=saveskinimage,skinstring=[THE SKIN STRING TO SET],multi=[OPTIONAL: true/false],header=[OPTIONAL: header for select window]             
+RunScript(script.skin.helper.service,action=saveskinimage,skinstring=[THE SKIN STRING TO SET],multi=[OPTIONAL: true/false],header=[OPTIONAL: header for select window])            
 ```
 You must supply the name of the skin string that must be set with the result (path will be stored as special://)
 Optional you can specify if you allow image folders to be selected (multiimage) or a custom dialog header.
@@ -181,7 +181,7 @@ ________________________________________________________________________________
 Can be used to strip/split a string, the results will be stored to a window property.
 
 ```
-RunScript(script.skin.helper.service,action=stripstring,splitchar=[splitter text],string=[your string],output=[your window prop]             
+RunScript(script.skin.helper.service,action=stripstring,splitchar=[splitter text],string=[your string],output=[your window prop])         
 ```
 
 Example:
