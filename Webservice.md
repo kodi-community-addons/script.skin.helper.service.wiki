@@ -16,7 +16,7 @@ If you want to use them inside a panel (so you can list all channels with correc
 ```xml
 <control type="image">
     <!--pvr thumb image-->
-    <texture background="true">http://localhost:52307/getpvrthumb&amp;title=$INFO[Listitem.Title]&amp;channel=$INFO[ListItem.ChannelName]&amp;type=poster</texture>
+    <texture background="true">http://localhost:52307/getpvrthumb/?title=$INFO[Listitem.Title]&amp;channel=$INFO[ListItem.ChannelName]&amp;type=poster</texture>
     <visible>Skin.HasSetting(SkinHelper.EnablePVRThumbs + SubString(ListItem.FolderPath,pvr://)</visible>
 </control>
 ```
@@ -37,13 +37,13 @@ You can use this to search for a general thumb using google images. For example 
 ```xml
 <control type="image">
     <!--thumb image-->
-    <texture background="true">http://localhost:52307/getthumb&amp;title=$INFO[Listitem.Label]</texture>
+    <texture background="true">http://localhost:52307/getthumb/?title=$INFO[Listitem.Label]</texture>
 </control>
 ```
 The argument to pass is title which will be the searchphrase. In the above example replace $INFO[Listitem.Label] with any other infolabel or text.
 For example inside DialogVideoInfo.xml to supply a thumb of the director:
 
-<texture background="true">http://localhost:52307/getthumb&amp;title=$INFO[Listitem.Director] IMDB</texture>
+<texture background="true">http://localhost:52307/getthumb/?title=$INFO[Listitem.Director] IMDB</texture>
 
 Optional parameter: fallback --> Allows you to set a fallback image if no image was found.
 For example &amp;fallback=DefaultDirector.png
@@ -56,7 +56,7 @@ You can use this to have the music artwork inside a list/panel container.
 ```xml
 <control type="image">
     <!--music artwork-->
-    <texture background="true">http://localhost:52307/getmusicart&amp;artist=$INFO[Listitem.Artist]&amp;track=$INFO[Listitem.Title]&amp;album=$INFO[Listitem.Album]&amp;type=banner,clearlogo,discart</texture>
+    <texture background="true">http://localhost:52307/getmusicart/?artist=$INFO[Listitem.Artist]&amp;track=$INFO[Listitem.Title]&amp;album=$INFO[Listitem.Album]&amp;type=banner,clearlogo,discart</texture>
 </control>
 ```
 The arguments to pass are album, track and artist. You can supply all of them or just a selection (e.g. artist+album)
@@ -74,7 +74,7 @@ With this little workaround you can also use them inside containers...
 ```xml
 <control type="image">
     <!--music artwork-->
-    <texture background="true">http://localhost:52307/getvarimage&amp;title=$INFO{MyCustomWindowProp)}</texture>
+    <texture background="true">http://localhost:52307/getvarimage/?title=$INFO{MyCustomWindowProp)}</texture>
 </control>
 ```
 
@@ -92,30 +92,21 @@ You can use this to create a custom view for movie/tvshow genres with posters/fa
 
 ```xml
 poster 1 for movies in genre X:
-http://localhost:52307/getmoviegenreimages&amp;title=$INFO[Listitem.Label]&amp;type=poster.0&amp;fallback=DefaultGenre.png
+http://localhost:52307/getmoviegenreimages/?title=$INFO[Listitem.Label]&amp;type=poster.0&amp;fallback=DefaultGenre.png
 
 poster 1 for tvshows in genre X:
-http://localhost:52307/gettvshowgenreimages&amp;title=$INFO[Listitem.Label]&amp;type=poster.0&amp;fallback=DefaultGenre.png
+http://localhost:52307/gettvshowgenreimages/?title=$INFO[Listitem.Label]&amp;type=poster.0&amp;fallback=DefaultGenre.png
 
 
 fanart 1 for movies in genre X:
-http://localhost:52307/getmoviegenreimages&amp;title=$INFO[Listitem.Label]&amp;type=fanart.0&amp;fallback=DefaultGenre.png</texture>
+http://localhost:52307/getmoviegenreimages/?title=$INFO[Listitem.Label]&amp;type=fanart.0&amp;fallback=DefaultGenre.png</texture>
 
 
 fanart 1 for tvshows in genre X:
-http://localhost:52307/gettvshowgenreimages&amp;title=$INFO[Listitem.Label]&amp;type=fanart.0&amp;fallback=DefaultGenre.png
+http://localhost:52307/gettvshowgenreimages/?title=$INFO[Listitem.Label]&amp;type=fanart.0&amp;fallback=DefaultGenre.png
 ```
 Possible types are poster.X and fanart.X (replace X with count, only 0-4 are available)
 Replace getmoviegenreimages with getmoviegenreimagesrandom to have the artwork items be randomly pulled from the db instead of sorted alphabetically.
-
-
-##### Animated poster
-You can use this to retrieve the animated poster for a movie (if exists)
-Note: movies only and you must supply the imdbid of the movie.
-
-```
-http://localhost:52307/getanimatedposter&amp;imdbid=$INFO[Listitem.IMDBNumber]&amp;fallback=$INFO[Listitem.Art(poster)]
-```
 
 
 ##### Webservice optional paramameters
