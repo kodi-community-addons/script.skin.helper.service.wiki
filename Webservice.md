@@ -16,7 +16,7 @@ If you want to use them inside a panel (so you can list all channels with correc
 ```xml
 <control type="image">
     <!--pvr thumb image-->
-    <texture background="true">http://localhost:52307/getpvrthumb/?title=$INFO[Listitem.Title]&amp;channel=$INFO[ListItem.ChannelName]&amp;type=poster</texture>
+    <texture background="true">http://localhost:52307/getpvrthumb/?title=$ESCINFO[Listitem.Title]&amp;channel=$ESCINFO[ListItem.ChannelName]&amp;type=poster</texture>
     <visible>Skin.HasSetting(SkinHelper.EnablePVRThumbs + SubString(ListItem.FolderPath,pvr://)</visible>
 </control>
 ```
@@ -24,7 +24,7 @@ The above example will return the PVR artwork, you can specify the type that sho
 You can also supply multiple arttypes by using , (comma as a seperator. In that case the script will supply the image for the first arttype found.
 
 Optional parameter: fallback --> Allows you to set a fallback image if no image was found.
-For example &amp;fallback=$INFO[ListItem.Icon]
+For example &amp;fallback=$ESCINFO[ListItem.Icon]
 
 Optional parameter: year --> For more accurate results the year (or release date is passed to the TMDB lookup.
 For example &amp;year=$INFO[ListItem.Year]
@@ -37,13 +37,13 @@ You can use this to search for a general thumb using google images. For example 
 ```xml
 <control type="image">
     <!--thumb image-->
-    <texture background="true">http://localhost:52307/getthumb/?title=$INFO[Listitem.Label]</texture>
+    <texture background="true">http://localhost:52307/getthumb/?title=$ESCINFO[Listitem.Label]</texture>
 </control>
 ```
-The argument to pass is title which will be the searchphrase. In the above example replace $INFO[Listitem.Label] with any other infolabel or text.
+The argument to pass is title which will be the searchphrase. In the above example replace $ESCINFO[Listitem.Label] with any other infolabel or text.
 For example inside DialogVideoInfo.xml to supply a thumb of the director:
 
-<texture background="true">http://localhost:52307/getthumb/?title=$INFO[Listitem.Director] IMDB</texture>
+<texture background="true">http://localhost:52307/getthumb/?title=$ESCINFO[Listitem.Director] IMDB</texture>
 
 Optional parameter: fallback --> Allows you to set a fallback image if no image was found.
 For example &amp;fallback=DefaultDirector.png
@@ -56,7 +56,7 @@ You can use this to have the music artwork inside a list/panel container.
 ```xml
 <control type="image">
     <!--music artwork-->
-    <texture background="true">http://localhost:52307/getmusicart/?artist=$INFO[Listitem.Artist]&amp;track=$INFO[Listitem.Title]&amp;album=$INFO[Listitem.Album]&amp;type=banner,clearlogo,discart</texture>
+    <texture background="true">http://localhost:52307/getmusicart/?artist=$ESCINFO[Listitem.Artist]&amp;track=$ESCINFO[Listitem.Title]&amp;album=$ESCINFO[Listitem.Album]&amp;type=banner,clearlogo,discart</texture>
 </control>
 ```
 The arguments to pass are album, track and artist. You can supply all of them or just a selection (e.g. artist+album)
@@ -118,3 +118,8 @@ For example &amp;fallback=$INFO[ListItem.Thumb]
 For example &amp;refresh=$INFO[System.Time(hh)]
 
 * json=true --> If this parameter is given, the result will be sent as json and not as image. This comes in handy when other addons want to use the images provided by skinhelper. NOTE to addon devs: For more flexibility you should check out the Kodi module script.module.skin.helper.artutils
+
+
+*Generic note*
+
+If you pass variables to the webservice, prefer to use $ESCINFO instead of just $INFO so the variable will be sent within quotes. Otherwise you could get in trouble if the title contains special characters.
