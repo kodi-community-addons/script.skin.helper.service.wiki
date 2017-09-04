@@ -23,7 +23,7 @@ In that case, artwork is automatically retrieved from fanart.tv and the window p
 |SkinHelper.ListItem.Art.Clearart | Clearart image | 
 |SkinHelper.ListItem.Art.Landscape | Landscape image | 
 |SkinHelper.ListItem.Art.Clearlogo | Clearlogo image | 
-|SkinHelper.ListItem.Art.Discart | Discrt image | 
+|SkinHelper.ListItem.Art.Discart | Discart image | 
 |SkinHelper.ListItem.Art.Banner | Banner image | 
 |SkinHelper.ListItem.Art.CharacterArt | CharacterArt image | 
 |SkinHelper.ListItem.Art.AnimatedPoster | Animated Movie poster image -if enabled and available- |
