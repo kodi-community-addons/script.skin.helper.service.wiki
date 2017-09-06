@@ -36,19 +36,12 @@ For tvshows, also at season and episode level.
 |SkinHelper.ListItem.Popularity | Popularity index on TMDB |
 |SkinHelper.ListItem.RottenTomatoes.Rating | rotten tomatoes rating |
 |SkinHelper.ListItem.RottenTomatoes.Rating.Percent | rotten tomatoes rating as percentage of 100 |
-|SkinHelper.ListItem.RottenTomatoes.Meter | rotten tomatoes meter [no longer available] |
 |SkinHelper.ListItem.RottenTomatoes.Fresh | rotten tomatoes fresh count |
 |SkinHelper.ListItem.RottenTomatoes.Rotten | rotten tomatoes rotten count |
 |SkinHelper.ListItem.RottenTomatoes.Image | rotten tomatoes image description (e.g. certified) |
-|SkinHelper.ListItem.RottenTomatoes.Reviews | number of official reviews on Rotten tomatoes [no longer available] |
-|SkinHelper.ListItem.RottenTomatoes.Consensus | critic consensus from rotten tomatoes [no longer available] |
-|SkinHelper.ListItem.RottenTomatoes.UserMeter | rotten tomatoes user meter[no longer available] |
-|SkinHelper.ListItem.RottenTomatoes.UserRating | user rating from rotten tomatoes [no longer available] |
-|SkinHelper.ListItem.RottenTomatoes.UserRating.Percent | user rating from rotten tomatoes as percentage of 100 [no longer available] |
-|SkinHelper.ListItem.RottenTomatoes.UserReviews | No. of user reviews on rotten tomatoes [no longer available] |
-|SkinHelper.ListItem.RottenTomatoes.Url | url of the item on rotten tomatoes [no longer available] |
 |SkinHelper.ListItem.MetaCritic.Rating | rating from metacritic |
 |SkinHelper.ListItem.IMDB.Top250 | Position of the movie or tvshow in the IMDB Top250 |
+|SkinHelper.ListItem.IMDB.Plot | Plot of the movie or tvshow on IMDB |
 |SkinHelper.ListItem.Budget | budget spent to this movie in dollars (from tmdb)| |
 |SkinHelper.ListItem.Budget.formatted | The budget formatted with commas to distunguish thousands| |
 |SkinHelper.ListItem.Revenue | revenue for this movie in dollars (from tmdb |
