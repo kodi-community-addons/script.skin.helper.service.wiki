@@ -29,3 +29,4 @@ In that case, artwork is automatically retrieved from fanart.tv and the window p
 |SkinHelper.ListItem.Art.AnimatedPoster | Animated Movie poster image -if enabled and available- |
 |SkinHelper.ListItem.Art.AnimatedFanart | Animated Movie fanart image -if enabled and available- |
 |SkinHelper.ListItem.Art.ExtraFanArt | Extrafanart path for the listitem -if enabled and available- | 
+|SkinHelper.ListItem.Art.ChannelLogo | PVR Channel logo -if pvr art enabled and available- | 
