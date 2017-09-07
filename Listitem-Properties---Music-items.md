@@ -1,4 +1,4 @@
-#### Music library window properties
+#### Music library window properties, property doesn't work in containers.
 Some additional window properties that can be used in the music library.
 The artwork is detected in the music paths automatically. Also in the addon settings for the skinhelper metadata module, you can enable a scraper for music artwork.
 Properties will also work for any addons providing music (if scraper enabled).
