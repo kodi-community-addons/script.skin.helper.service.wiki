@@ -1,4 +1,4 @@
-#### Movie sets window properties
+#### Movie sets window properties, property doesn't work in containers.
 If the selected listitem in the videolibrary is a movie set, some additional window properties are provided:
 
 | property 			| description |
