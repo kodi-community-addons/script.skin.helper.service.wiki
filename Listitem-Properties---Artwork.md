@@ -1,4 +1,4 @@
-### Art properties
+### Art properties, property doesn't work in containers.
 All default artwork properties from the listitem will also be filled as Window Property (see common properties).
 
 E.g. ListItem.Art(poster) will result in the SkinHelper.ListItem.Art.Poster window property
