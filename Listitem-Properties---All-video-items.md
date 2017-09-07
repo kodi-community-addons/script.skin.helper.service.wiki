@@ -1,4 +1,4 @@
-### Properties available for all video items
+### Properties available for all video items, property doesn't work in containers.
 These properties are available for all video items including PVR (if scraper enabled)
 For tvshows, also at season and episode level.
 
