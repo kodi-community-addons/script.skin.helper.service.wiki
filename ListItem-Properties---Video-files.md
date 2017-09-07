@@ -1,4 +1,4 @@
-### Properties available for all video file items
+### Properties available for all video file items, property doesn't work in containers.
 These properties are available for in-library playable videos only (musicvideos, movies, episodes)
 
 | property | description | 
