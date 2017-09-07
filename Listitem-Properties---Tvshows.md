@@ -1,4 +1,4 @@
-### Properties available for tvshows only
+### Properties available for tvshows only, property doesn't work in containers.
 
 These properties are available for all tvshows items (including PVR if scraper enabled).
 Also at season and episode level.
