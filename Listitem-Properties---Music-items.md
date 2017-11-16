@@ -18,6 +18,8 @@ The music library properties are only filled if the feature is enabled:
 | SkinHelper.ListItem.Art.FanArt | Will return the Artist's fanart image for the current selected item in the list. |
 | SkinHelper.ListItem.Art.ClearLogo | Will return the Artist's logo image for the current selected item in the list. |
 | SkinHelper.ListItem.Art.ClearLogos | Will return all clearlogo images as a special path to use with multiimage |
+| SkinHelper.ListItem.Art.ClearArt | Will return the Artist's clearart image for the current selected item in the list. |
+| SkinHelper.ListItem.Art.ClearArts | Will return all clearart images as a special path to use with multiimage |
 | SkinHelper.ListItem.Art.DiscArt | Will return the Album's cd art image for the current selected item in the list. |
 | SkinHelper.ListItem.Art.ExtraFanArt | Will return the ExtraFanArt path (if exists for the current selected item in the list, to be used in a multiimage control. |
 | SkinHelper.ListItem.Art.Thumb | Returns the album thumb image if exist, fallback to artist image |
