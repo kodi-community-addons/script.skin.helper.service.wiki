@@ -14,8 +14,10 @@
 * [Extrafanart](ListItem-Properties---Extrafanart)
 * [Animated Art](Listitem-Properties---Animated-Art)
 * [Studio Logos](Listitem-Properties---Studio-logos)
-* **[Widgets Properties](Widget-Properties)**
-* **[Player Properties](Player-Properties)**
+
+**[Widgets Properties](Widget-Properties)**
+
+**[Player Properties](Player-Properties)**
 
 _________________
 #### Settings
