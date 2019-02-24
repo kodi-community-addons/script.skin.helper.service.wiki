@@ -22,10 +22,10 @@ ____________________
 
 **Also check out these other complementary Skin Helper addons:**
 
-* [Skin Helper Widgets](https://github.com/marcelveldt/script.skin.helper.widgets) - providing widgets for all kinds of media types
+* [Skin Helper Widgets](https://github.com/kodi-community-addons/script.skin.helper.widgets) - providing widgets for all kinds of media types
 
-* [Skin Helper Backgrounds](https://github.com/marcelveldt/script.skin.helper.backgrounds) - providing rotating fanart images, wall collections and smart shortcuts
+* [Skin Helper Backgrounds](https://github.com/kodi-community-addons/script.skin.helper.backgrounds) - providing rotating fanart images, wall collections and smart shortcuts
 
-* [Skin Helper Skin Backup](https://github.com/marcelveldt/script.skin.helper.skinbackup) - Allow user to backup skin settings or safe color themes
+* [Skin Helper Skin Backup](https://github.com/kodi-community-addons/script.skin.helper.skinbackup) - Allow user to backup skin settings or safe color themes
 
-* [Skin Helper Colorpicker](https://github.com/marcelveldt/script.skin.helper.colorpicker) - Color picker to store color values as skinstrings
+* [Skin Helper Colorpicker](https://github.com/kodi-community-addons/script.skin.helper.colorpicker) - Color picker to store color values as skinstrings
