@@ -149,16 +149,18 @@ You must supply the name of the setting as can be found in guisettings.xml or th
 ________________________________________________________________________________________________________
 
 #### Set Kodi setting
-Can be used to set a specific Kodi system setting (boolean/string/int).
+Can be used to set a specific Kodi system setting (string/int).
 
 ```
-RunScript(script.skin.helper.service,action=setkodisetting,setting=[NAME OF THE SETTING IN GUISETTINGS],value=[VALUE FOR THE SETTING])          
+RunScript(script.skin.helper.service,action=setkodisetting,setting=[NAME OF THE SETTING IN GUISETTINGS],value=[VALUE FOR THE SETTING-string])          
+```
+```
+RunScript(script.skin.helper.service,action=setkodisetting,setting=[NAME OF THE SETTING IN GUISETTINGS],numvalue=[VALUE FOR THE SETTING-integer])          
 ```
 You must supply the name of the setting as can be found in guisettings.xml or the Json API and the value.
 
 Example: Set the skin's sound addon
-```
-XBMC.RunScript(script.skin.helper.service,action=togglekodisetting,setting=lookandfeel.soundskin,value=resource.uisounds.titan.modern)
+```RunScript(script.skin.helper.service,action=setkodisetting,setting=network.httpproxyport,value=8080)
 ```
 
 ________________________________________________________________________________________________________
