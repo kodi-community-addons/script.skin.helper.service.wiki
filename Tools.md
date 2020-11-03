@@ -159,7 +159,7 @@ RunScript(script.skin.helper.service,action=setkodisetting,setting=[NAME OF THE 
 ```
 You must supply the name of the setting as can be found in guisettings.xml or the Json API and the value.
 
-Example: Set the skin's sound addon
+Example: Set the http proxy port
 ```
 RunScript(script.skin.helper.service,action=setkodisetting,setting=network.httpproxyport,value=8080)
 ```
