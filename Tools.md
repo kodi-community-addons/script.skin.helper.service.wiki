@@ -161,7 +161,7 @@ You must supply the name of the setting as can be found in guisettings.xml or th
 
 Example: Set the http proxy port
 ```
-RunScript(script.skin.helper.service,action=setkodisetting,setting=network.httpproxyport,value=8080)
+RunScript(script.skin.helper.service,action=setkodisetting,setting=network.httpproxyport,numvalue=8080)
 ```
 
 ________________________________________________________________________________________________________
