@@ -21,11 +21,16 @@ The music library properties are only filled if the feature is enabled:
 | SkinHelper.ListItem.Art.ClearArt | Will return the Artist's clearart image for the current selected item in the list. |
 | SkinHelper.ListItem.Art.ClearArts | Will return all clearart images as a special path to use with multiimage |
 | SkinHelper.ListItem.Art.DiscArt | Will return the Album's cd art image for the current selected item in the list. |
+| SkinHelper.ListItem.Art.Landscape| Will return the artist art image for the current selected item in the list. |
 | SkinHelper.ListItem.Art.ExtraFanArt | Will return the ExtraFanArt path (if exists for the current selected item in the list, to be used in a multiimage control. |
 | SkinHelper.ListItem.Art.Thumb | Returns the album thumb image if exist, fallback to artist image |
 | SkinHelper.ListItem.Art.AlbumThumb | Returns the album thumb image |
 | SkinHelper.ListItem.Art.ArtistThumb | Returns the artist thumb image |
-| SkinHelper.ListItem.Art.Thumbs | Will return all thumb images as a special path to use with multiimage |
+| SkinHelper.ListItem.Art.spine| Will return Album's  spine image |
+| SkinHelper.ListItem.Art.thumbback| Will return all thumb back image (theaudiodb) |
+| SkinHelper.ListItem.Art.album3Dflat| Will return album 3Dflatthumb image (theaudiodb) |
+| SkinHelper.ListItem.Art.album3Dface| Will return album 3Dfaceimage (theaudiodb) |
+| SkinHelper.ListItem.Art.album3Dthumb| Will return album 3Dthumb image (theaudiodb) |
 | SkinHelper.ListItem.Plot | Returns the album's description or if empty the artist info. Can be used at both album- and songlevel.  |
 | SkinHelper.ListItem.Tracks | Returns all tracks for the selected album, separated by / (kodi default) |
 | SkinHelper.ListItem.Tracks.Formatted | Same as Tracklist, but prefixed with a • character and each track on a newline|
@@ -39,6 +44,16 @@ The music library properties are only filled if the feature is enabled:
 | SkinHelper.ListItem.AlbumsCompilationsCount | Returns the number of compilation albums the artist appears on for the selected artist |
 | SkinHelper.ListItem.AlbumsCompilations | Returns the compilation albums the artist appears on for the selected artist |
 | SkinHelper.ListItem.Duration | Returns the total duration of all songs of the album in minutes |
+| SkinHelper.ListItem.albumlabel| Returns the Album Label, useful for thumb with "resource.images.recordlabels.white" |
+| SkinHelper.ListItem.style| Returns the Album style |
+| SkinHelper.ListItem.mood| Returns the Album mood |
+| SkinHelper.ListItem.country| Returns the country of Artist's |
+| SkinHelper.ListItem.members| Returns the number of Artist members |
+| SkinHelper.ListItem.gender| Returns the gender of Artist |
+| SkinHelper.ListItem.formed| Returns the year of formed Artist group |
+| SkinHelper.ListItem.disbanded| Returns the status of Artist group |
+| SkinHelper.ListItem.born| Returns the Artist year of birth |
+| SkinHelper.ListItem.died| Returns the Artist year of death |
 | SkinHelper.ListItem.LastFM.listeners | No of listeners for this artist/album on LastFM |
 | SkinHelper.ListItem.LastFM.playcount | No of plays for this artist/album on LastFM |
 | SkinHelper.ListItem.LastFM.tags | Tags for this artist/album on LastFM |
