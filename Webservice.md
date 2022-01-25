@@ -1,7 +1,7 @@
 
 #### Webservice --> $INFO images inside list/panel containers and image lookups
 This script comes with a little web-helper service to retrieve images that are normally only available as window property and/or only available for the current focused listitem, such as the pvr artwork or music artwork.
-
+***This service is removed for Matrix version
 
 NOTE: The scripts webservice runs on tcp port 52307. This is currently hardcoded because there is no way to pass the port as a variable to the skin inside a list (which was the whole purpose of the webservice in the first place)
 
