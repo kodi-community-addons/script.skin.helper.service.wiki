@@ -9,6 +9,7 @@ For tvshows, also at season and episode level.
 |SkinHelper.ListItem.Premiered.formatted | Localized variation of premiere date |
 |SkinHelper.ListItem.MPAA | Mpaa rating ( as provided by kodi listitem or IMDB as fallback) |
 |SkinHelper.ListItem.Tagline | Tagline for the movie |
+SkinHelper.ListItem.Trakt.Tagline | Tagline for the movie from trakt |
 |SkinHelper.ListItem.Duration | Formatted duration hours:minutes of total runtime |
 |SkinHelper.ListItem.Duration.Hours | Only the hours part of duration |
 |SkinHelper.ListItem.Duration.Minutes | Only the minutes part of duration |
@@ -30,9 +31,11 @@ For tvshows, also at season and episode level.
 |SkinHelper.ListItem.Rating.percent.IMDB | rating on IMDB as percentage of 100 |
 |SkinHelper.ListItem.Rating.MC | rating on Metacritic |
 |SkinHelper.ListItem.Rating.TMDB | rating on TMDB |
+|SkinHelper.ListItem.Rating.Trakt | rating on Trakt|
 |SkinHelper.ListItem.Votes | No. of votes as provided by the listitem or IMDB if listitem has no value |
 |SkinHelper.ListItem.Votes.IMDB | No. of votes on IMDB |
 |SkinHelper.ListItem.Votes.TMDB | No. of votes on TMDB |
+|SkinHelper.ListItem.Votes.Trakt | No. of votes on Trakt |
 |SkinHelper.ListItem.Popularity | Popularity index on TMDB |
 |SkinHelper.ListItem.RottenTomatoes.Rating | rotten tomatoes rating |
 |SkinHelper.ListItem.RottenTomatoes.Rating.Percent | rotten tomatoes rating as percentage of 100 |
@@ -42,9 +45,13 @@ For tvshows, also at season and episode level.
 |SkinHelper.ListItem.MetaCritic.Rating | rating from metacritic |
 |SkinHelper.ListItem.IMDB.Top250 | Position of the movie or tvshow in the IMDB Top250 |
 |SkinHelper.ListItem.IMDB.Plot | Plot of the movie or tvshow on IMDB |
+|SkinHelper.ListItem.Trakt.Plot | Plot of the movie or tvshow on trakt|
 |SkinHelper.ListItem.Budget | budget spent to this movie in dollars (from tmdb)| |
 |SkinHelper.ListItem.Budget.formatted | The budget formatted with commas to distunguish thousands| |
 |SkinHelper.ListItem.Revenue | revenue for this movie in dollars (from tmdb |
 |SkinHelper.ListItem.Revenue.formatted | The Revenue formatted with commas to distunguish thousands| |
+|SkinHelper.ListItem.Trailer| Trailer of the movie or tvshow on TMDB|
+|SkinHelper.ListItem.Trakt.Trailer| Trailer of the movie or tvshow on trakt|
+|SkinHelper.ListItem.Aired.Episodes| Number of the episodes in tvshow|
 
 _____
