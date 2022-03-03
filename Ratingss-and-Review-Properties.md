@@ -20,22 +20,22 @@ Besides all normal properties, the following additional properties for rating wi
 |SkinHelper.ListItem.Rating.MC | rating on metacritic (OMDB) |
 |SkinHelper.ListItem.Rating.Trakt| rating on Trakt |
 |SkinHelper.ListItem.Votes.Trakt | No. of votes on Trakt |
-|SkinHelper.ListItem.RottenTomatoes.Rating | / |
-|SkinHelper.ListItem.RottenTomatoes.Rating.Percent | / |
+|SkinHelper.ListItem.RottenTomatoes.Rating | rating on RottenTomatoes |
+|SkinHelper.ListItem.RottenTomatoes.Rating.Percent | rating on RottenTomatoes |
 |SkinHelper.ListItem.RottenTomatoes.Fresh | / |
 |SkinHelper.ListItem.RottenTomatoes.Rotten | / |
 |SkinHelper.ListItem.RottenTomatoes.Image | / |
 |SkinHelper.ListItem.tomatoImage | / |
-|SkinHelper.ListItem.RottenTomatoes.Meter | / |
-|SkinHelper.ListItem.RT.CriticsNumReviews | / |
-|SkinHelper.ListItem.flixster.average | / |
-|SkinHelper.ListItem.flixster.numNotInterested | / |
-|SkinHelper.ListItem.flixster.likeability | / |
-|SkinHelper.ListItem.flixster.numScores | / |
-|SkinHelper.ListItem.flixster.numWantToSee | / |
-|SkinHelper.ListItem.flixster.popcornScore | / |
-|SkinHelper.ListItem.RT.rating | / |
-|SkinHelper.ListItem.RT.certifiedFresh | / |
+|SkinHelper.ListItem.RottenTomatoes.Meter | rating on RottenTomatoes |
+|SkinHelper.ListItem.RT.CriticsNumReviews | No. of review on RottenTomatoes |
+|SkinHelper.ListItem.flixster.average | rating on flixster RottenTomatoes |
+|SkinHelper.ListItem.flixster.numNotInterested | No. of NotInterested on flixster RottenTomatoes |
+|SkinHelper.ListItem.flixster.likeability | No. of likeability on flixster RottenTomatoes |
+|SkinHelper.ListItem.flixster.numScores | rating on flixster RottenTomatoes |
+|SkinHelper.ListItem.flixster.numWantToSee | No. of WantToSee on flixster RottenTomatoes |
+|SkinHelper.ListItem.flixster.popcornScore | Label (for image) |
+|SkinHelper.ListItem.RT.rating | rating on RottenTomatoes |
+|SkinHelper.ListItem.RT.certifiedFresh | True (for image) |
 |SkinHelper.ListItem.RT.review.#.id | / |
 |SkinHelper.ListItem.RT.review.#.name | / |
 |SkinHelper.ListItem.RT.review.#.rating | / |
