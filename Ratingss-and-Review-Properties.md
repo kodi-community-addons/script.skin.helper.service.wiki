@@ -1,7 +1,4 @@
-### Properties available for tvshows only, property doesn't work in containers.
-
-These properties are available for all tvshows items (including PVR if scraper enabled).
-Also at season and episode level.
+### Properties available for Movie and tvshow , property doesn't work in containers.
 
 Besides all normal properties, the following additional properties for rating will be available:
 
