@@ -36,7 +36,6 @@ Besides all normal properties, the following additional properties for rating wi
 |SkinHelper.ListItem.flixster.popcornScore | / |
 |SkinHelper.ListItem.RT.rating | / |
 |SkinHelper.ListItem.RT.certifiedFresh | / |
-|SkinHelper.ListItem.RT.consensus | / |
 |SkinHelper.ListItem.RT.review.#.id | / |
 |SkinHelper.ListItem.RT.review.#.name | / |
 |SkinHelper.ListItem.RT.review.#.rating | / |
@@ -59,13 +58,13 @@ Besides all normal properties, the following additional properties for rating wi
 |SkinHelper.ListItem.tomatometerScoreAll.notLikedCount | / |
 |SkinHelper.ListItem.tomatometerScoreAll.ratingCount | / |
 |SkinHelper.ListItem.tomatometerScoreAll.reviewCount | / |
-|SkinHelper.ListItem.tomatometerScoreAll.audienceClass | / |
+|SkinHelper.ListItem.tomatometerScoreAll.tomatometerState | / |
 |SkinHelper.ListItem.tomatometerScoreAll.score | / |
 |SkinHelper.ListItem.tomatometerScoreTop.averageRating | / |
 |SkinHelper.ListItem.tomatometerScoreTop.likedCount | / |
 |SkinHelper.ListItem.tomatometerScoreTop.notLikedCount | / |
 |SkinHelper.ListItem.tomatometerScoreTop.ratingCount | / |
 |SkinHelper.ListItem.tomatometerScoreTop.reviewCount | / |
-|SkinHelper.ListItem.tomatometerScoreTop.audienceClass | / |
+|SkinHelper.ListItem.tomatometerScoreTop.tomatometerState | / |
 |SkinHelper.ListItem.tomatometerScoreTop.score | / |
 
