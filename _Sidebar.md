@@ -15,7 +15,7 @@
 * [Animated Art](Listitem-Properties---Animated-Art)
 * [Studio Logos](Listitem-Properties---Studio-logos)
 
-**[Ratingss Properties](Ratingss and Review Properties)**
+**[Ratingss Properties](Ratingss-and-Review-Properties)**
 
 **[Widgets Properties](Widget-Properties)**
 
